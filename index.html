@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Class 11 Math Ray & Martin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="menu-icon" onclick="openMenu()">☰</div>
+    <h1>Class 11 - Ray & Martin</h1>
+</header>
+
+<div id="sideMenu" class="side-menu">
+    <span onclick="closeMenu()">✖</span>
+    <h2>Menu</h2>
+    <p><b>Creator:</b> Faltu chele</p>
+    <p>Info: Chapter 13-18 Solutions</p>
+    <p>About: Explanation + PDF Solutions</p>
+</div>
+
+<div id="home" class="container"></div>
+
+<div id="chapterPage" class="container hidden">
+    <button onclick="goBack()">⬅ Back</button>
+    <h2 id="chapterTitle"></h2>
+
+    <div class="options">
+        <button onclick="showVideo()">▶ Play Explanation</button>
+        <button onclick="showPDF()">📄 See Solutions</button>
+    </div>
+
+    <div id="viewerArea"></div>
+
+    <div class="nav-buttons">
+        <button onclick="prevChapter()">⬅ Previous</button>
+        <button onclick="nextChapter()">Next ➡</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
